@@ -23,7 +23,7 @@ This repository hosts the official **Free Edition** of Lumen Editor alongside pu
 ## Download & Installation
 
 1. Go to the **[Releases](../../releases)** section on the right side of this page.
-2. Download the latest archive for your operating system (e.g., `LumenEditor-Free-v1.0-Win64.zip`).
+2. Download the latest archive for your operating system (e.g., `Lumen-Editor-winx64.zip`).
 3. Extract the `.zip` archive into a folder of your choice.
 4. Run `LumenEditor.exe` to start creating or editing projects.
 
